@@ -1,3 +1,4 @@
+//Contador de clics
 let contador = 0;
 
 const numero = document.getElementById("numero");
